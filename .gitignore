@@ -1,0 +1,14 @@
+# Executables
+*.exe
+dpi_engine
+dpi_simple
+
+# Generated PCAP outputs
+*.pcap
+
+# Build folders
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
